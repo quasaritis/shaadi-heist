@@ -2,6 +2,8 @@
 
 A browser party game for 2–6 cousins. Pinky Didi is getting married, Bade Mama has declared every gulab jamun "reserved for the baraatis", and you and your cousins have sworn to raid the dessert counter together. Every one of you is lying.
 
+**Play:** https://shaadi-heist.vercel.app
+
 ## How it plays
 
 - Grab jamuns at the mithai counter. They stack on your plate, and every jamun slows you down.
